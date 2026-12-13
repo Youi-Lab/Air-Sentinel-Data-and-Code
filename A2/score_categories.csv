@@ -1,0 +1,7 @@
+Group,Score class,Rooms,Percent
+Classrooms,poor (<1),4,5.5
+Classrooms,acceptable (1-2),26,35.6
+Classrooms,excellent (>2),43,58.9
+Other rooms,poor (<1),9,27.3
+Other rooms,acceptable (1-2),13,39.4
+Other rooms,excellent (>2),11,33.3
