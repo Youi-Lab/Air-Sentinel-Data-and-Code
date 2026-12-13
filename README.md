@@ -1,4 +1,4 @@
-**Air-Sentinel: data and code for the reviewers' comments**
+**Air-Sentinel: data and code **
 
 ## Figure 1: air pollution sources in the SLPMA ([folder](https://github.com/Youi-Lab/Air-Sentinel-Data-and-Code/blob/main/Figure1))
 
