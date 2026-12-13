@@ -1,8 +1,8 @@
 Metric,Value
-Mean concentration across schools (ppm ± SD),654.3 ± 90.6
-Median concentration across schools (ppm),637.9
+Mean concentration across schools (ppm ± SD),647.7 ± 84.9
+Median concentration across schools (ppm),626.9
 Peak concentration recorded (ppm),1189.3
-Schools exceeding 1000 ppm (any day),"5 (1, 10, 11, 3, 9)"
-Mean CV across schools (± SD),0.124 ± 0.062
+Schools exceeding 1000 ppm (any day),"4 (1, 10, 3, 9)"
+Mean CV across schools (± SD),0.114 ± 0.059
 Range of CV,0.0 – 0.258
 Series with extreme large CV (any day CV > 0.5),0 (—)
