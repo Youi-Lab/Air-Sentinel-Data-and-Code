@@ -1,5 +1,13 @@
 **Air-Sentinel: data and code for the reviewers' comments**
 
+## Figure 1: air pollution sources in the SLPMA ([folder](https://github.com/Youi-Lab/Air-Sentinel-Data-and-Code/blob/main/Figure1))
+
+* Code: `Figure1.ipynb`. Data: `dataset/` (INEGI 2023 urban AGEB boundaries, DENUE-INEGI stationary pollution sources and emission records). Output: `Figure1.pdf`.
+* Map of the San Luis Potosí Metropolitan Area: urban areas of San Luis Potosí (028) and Soledad de Graciano Sánchez (035).
+* Points from state 24 are kept when they fall inside the rectangle around these urban areas. Dots: pollution sources. Triangles: sources with emission data.
+* Density: Epanechnikov kernel density estimate on the sphere (haversine distance), bandwidth 0.0007 rad (about 4.5 km), evaluated on a 500 × 500 grid, scaled to a maximum of 1 and drawn in 8 bands inside the urban areas.
+* Sources: INEGI Marco Geoestadístico 2023 (https://www.inegi.org.mx/temas/mg/) and DENUE-INEGI (https://www.inegi.org.mx/app/mapa/denue/default.aspx).
+
 
 **A2: ACH statistics and ventilation score** ([folder](A2))
 - Code: `A2.ipynb`. Data: `dataset/`.
