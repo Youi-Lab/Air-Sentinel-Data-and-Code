@@ -20,7 +20,7 @@
 - Code: `FigureS2.ipynb`. Data: `dataset/`. Output: `FigureS2.pdf`.
 - Box plots of the score, calculated as in A2.
 
-## Figures S3 and S4: ventilation maps ([folder](https://github.com/Youi-Lab/Air-Sentinel-Data-and-Code/blob/main/FigureS3-FigureS4))
+### Figures S3 and S4: ventilation maps ([folder](https://github.com/Youi-Lab/Air-Sentinel-Data-and-Code/blob/main/FigureS3-FigureS4))
 
 * Code: `FigureS3_S4.ipynb`. Data: `dataset/` (room locations and the INEGI 2023 municipal geometry). Outputs: `FigureS3.pdf` (classrooms) and `FigureS4.pdf` (other rooms).
 * Maps of the San Luis Potosí metropolitan area (San Luis Potosí and Soledad de Graciano Sánchez). Each room is coloured by its score class and marker size is proportional to its score.
